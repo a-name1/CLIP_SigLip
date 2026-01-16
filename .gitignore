@@ -1,0 +1,48 @@
+# 忽略数据集文件夹（含解压后的子目录、标注文件、临时压缩包）
+/datasets/
+*.tar.gz
+*.tar
+*.zip
+*.7z
+*.jsonl
+*.csv
+
+# 忽略权重模型文件夹（含 HuggingFace 缓存、模型配置备份）
+models/
+*.bin
+*.safetensors
+*.index.json
+config.json
+tokenizer.json
+tokenizer_config.json
+
+# 忽略 Python 缓存与编译文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 忽略运行结果与可视化文件
+*.png
+*.jpg
+*.jpeg
+*.svg
+*.pdf
+results/
+outputs/
+
+# 忽略环境配置与日志文件
+.env
+*.env
+*.log
+*.err
+.DS_Store  # macOS 系统隐藏文件
+Thumbs.db  # Windows 系统缩略图文件
+
+# 忽略离线运行缓存（Transformers 离线模式缓存）
+transformers_cache/
+.huggingface/
